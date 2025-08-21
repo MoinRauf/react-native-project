@@ -4,7 +4,7 @@ module.exports = function (api) {
     presets: [
       ["babel-preset-expo", { jsxImportSource: "nativewind" }],
       "nativewind/babel",
-      "react-native-reanimated/plugin", // 👈 must be last
     ],
+    plugins: ["expo-router/babel", "react-native-reanimated/plugin"],
   };
 };
