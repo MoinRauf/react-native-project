@@ -5,7 +5,7 @@ export default function Index() {
   return (
     <View className="flex-1 items-center justify-center bg-gradient-to-b from-gray-100 to-gray-300 px-4">
       <View className="p-6 bg-white rounded-2xl shadow-lg w-11/12 max-w-md">
-        <Text className="text-3xl font-extrabold text-center text-blue-600 mb-4">
+        <Text className="text-3xl font-extrabold text-center text-primary">
           Welcome to NativeWind 🎉
         </Text>
         <Text className="text-base text-gray-700 text-center mb-6">
